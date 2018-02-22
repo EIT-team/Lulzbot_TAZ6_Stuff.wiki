@@ -1,8 +1,17 @@
 # Using OctoPrint
 
 ## Connect through the web
-From a PC connected to the med phys ethernet go to the address `http://octopi.local/`. Login with 
+From a PC connected to the med phys ethernet go to the address `http://octopi.local/`. Login with username `eit` and the usual password. 
 
+To send print jobs you can hit *Save to file* in the bottom right, and save the `.gcode` file.
+![save to file](adasda)
+
+In Octoprint you can then select _Upload_ on the left hand side to select the .gcode file you just made
+![Upload](asdsadasdasd).
+Select the file from the list, and verify it is showing the correct filename under "File" in the left hand side. You can also check the gcode in the gcode viewer
+![gcode viewer](asd)
+
+You are now ready to hit that **PRINT** button!
 
 ## Connect via cura
 
