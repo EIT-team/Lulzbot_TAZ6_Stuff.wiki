@@ -1,7 +1,35 @@
-# Pi
+# Using OctoPrint
+
+## Connect through the web
+From a PC connected to the med phys ethernet go to the address `http://octopi.local/`. Login with 
+
+
+## Connect via cura
+
+#### Get the API key from Octoprint
+On the OctoPrint Settings menu, select **API** under the *features* menu, and copy the API key - you can hit the copy button on the right to add it to clipboard. 
+
+#### Add key to Octoprint
+On the main Cura screen, select Settings > Printer > Manage printers.
+
+![Manage printers selection](asdad)
+
+Select the _LulzBot TAZ6_ from the list and hit `Connect OctoPrint`, then select the `octopi._octoprint._tcp.local`. Then paste the **API** key you got in the previous step, and check `Show webcam image` if you want to check the print within cura. Then hit *Connect*
+
+
+![Cura octoprint settings](asdad)
+
+You can now send print jobs to the printer using the `Print with Octoprint` button in the bottom right.
+
+![print with octoprint](adasda)
+
+
+# Installing OctoPrint
+
+## Pi
 The image for octoprint was found [here](http://octoprint.org/). I followed the instructions there, and also the guide by [Thomas Sanladerer](https://youtu.be/MwsxO3ksxm4). I changed the SSH password and set the eit account details (ask a grown up for these)
 
-# Touch screen
+## Touch screen
 
 Touch screen for the Pi3 was bought [here](https://www.amazon.co.uk/gp/product/B013JECYF2/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) Elecrow 5 Inch Touch Screen HDMI Monitor HD 800x480 TFT LCD Display. [This guide](https://www.jeffgeerling.com/blog/2016/review-elecrow-hdmi-5-800x480-tft-display-xpt2046-touch-controller) has a good setup description for it. 
 
