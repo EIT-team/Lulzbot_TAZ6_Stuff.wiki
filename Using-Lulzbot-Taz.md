@@ -49,3 +49,6 @@ Touch screen for the Pi3 was bought [here](https://www.amazon.co.uk/gp/product/B
 The screen was calibrated using [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting)
 
 The touch screen UI plugin was installed using the guide on the wiki [here](https://github.com/BillyBlaze/OctoPrint-TouchUI)
+
+
+[camera cable](https://www.ebay.co.uk/sch/sis.html?_nkw=AlienSpec+CSI+DSI+Camera+Ribbon+Cable+for+Raspberry+Pi&_id=121051772597&&_trksid=p2057872.m2749.l2658)
