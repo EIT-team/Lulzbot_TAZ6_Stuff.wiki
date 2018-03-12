@@ -19,6 +19,17 @@ I only found this after, but [this video](https://www.youtube.com/watch?v=TH7gZm
 
 The Pi camera cable wasnt long enough so I bought another one [camera cable](https://www.ebay.co.uk/sch/sis.html?_nkw=AlienSpec+CSI+DSI+Camera+Ribbon+Cable+for+Raspberry+Pi&_id=121051772597&&_trksid=p2057872.m2749.l2658)
 
+### resolution
+Change the startup mpegstreamer settings for the picamera to increase the resolution and get the full FOV 
+```
+cd /root/bin
+sudo nano webcamd
+```
+then change `camera_raspi_options` on  line 10. I couldnt manage to get the full resolution of the pi camera working, but this seems to work ok
+
+`camera_raspi_options="-fps 10 -x 1640 -y 1232 -ex auto"`
+
+
 ### Timelapse
 Change to on `Z change`, then change the retraction Z-Hop to .1mm, otherwise it will take snapshots when it retracts, rather than change layers. 
 
