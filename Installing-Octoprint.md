@@ -3,7 +3,7 @@
 ## Pi
 The image for octoprint was found [here](http://octoprint.org/). I followed the instructions there, and also the guide by [Thomas Sanladerer](https://youtu.be/MwsxO3ksxm4). It was a hassle to get it to work on wifi because of Eduroam so I used Ethernet instead. 
 
-I changed the SSH password and set the eit account details (ask a grown up for these)
+I changed the SSH password and set the eit account details. The login details are given in `eit-nas/technical/lulzbot/octoprint_settings.txt`
 
 ## Touch screen
 
