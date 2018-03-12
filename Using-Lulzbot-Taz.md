@@ -36,19 +36,3 @@ You can now send print jobs to the printer using the `Print with Octoprint` butt
 
 ![print with octoprint](https://github.com/EIT-team/Lulzbot_TAZ6_Stuff/blob/master/guide_images/Cura_print_ready.png)
 
-
-# Installing OctoPrint
-
-## Pi
-The image for octoprint was found [here](http://octoprint.org/). I followed the instructions there, and also the guide by [Thomas Sanladerer](https://youtu.be/MwsxO3ksxm4). I changed the SSH password and set the eit account details (ask a grown up for these)
-
-## Touch screen
-
-Touch screen for the Pi3 was bought [here](https://www.amazon.co.uk/gp/product/B013JECYF2/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) Elecrow 5 Inch Touch Screen HDMI Monitor HD 800x480 TFT LCD Display. [This guide](https://www.jeffgeerling.com/blog/2016/review-elecrow-hdmi-5-800x480-tft-display-xpt2046-touch-controller) has a good setup description for it. 
-
-The screen was calibrated using [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting)
-
-The touch screen UI plugin was installed using the guide on the wiki [here](https://github.com/BillyBlaze/OctoPrint-TouchUI)
-
-
-[camera cable](https://www.ebay.co.uk/sch/sis.html?_nkw=AlienSpec+CSI+DSI+Camera+Ribbon+Cable+for+Raspberry+Pi&_id=121051772597&&_trksid=p2057872.m2749.l2658)
