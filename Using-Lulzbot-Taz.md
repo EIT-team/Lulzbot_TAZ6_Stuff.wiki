@@ -1,7 +1,7 @@
 # Using OctoPrint
 
 ## Connect through the web
-From a PC connected to the med phys ethernet go to the address `http://octopi.local/`. Login with username `eit` and the usual password. 
+From a PC connected to the med phys ethernet go to the address `http://octopi.local/`. Login with username `eit` and the usual password, given in `eit-nas/technical/lulzbot`
 ![Octoprint homepage](https://github.com/EIT-team/Lulzbot_TAZ6_Stuff/blob/master/guide_images/Octoprint_homepage.png)
 
 To send print jobs you can hit *Save to file* in the bottom right, and save the `.gcode` file.
