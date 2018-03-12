@@ -13,6 +13,18 @@ The screen was calibrated using [this guide](https://github.com/BillyBlaze/OctoP
 
 The touch screen UI plugin was installed using the guide on the wiki [here](https://github.com/BillyBlaze/OctoPrint-TouchUI)
 
-[camera cable](https://www.ebay.co.uk/sch/sis.html?_nkw=AlienSpec+CSI+DSI+Camera+Ribbon+Cable+for+Raspberry+Pi&_id=121051772597&&_trksid=p2057872.m2749.l2658)
+## Camera
 
-##
+I only found this after, but [this video](https://www.youtube.com/watch?v=TH7gZm52X-s) would have been very useful for setting this up!
+
+The Pi camera cable wasnt long enough so I bought another one [camera cable](https://www.ebay.co.uk/sch/sis.html?_nkw=AlienSpec+CSI+DSI+Camera+Ribbon+Cable+for+Raspberry+Pi&_id=121051772597&&_trksid=p2057872.m2749.l2658)
+
+### Timelapse
+Change to on `Z change`, then change the retraction Z-Hop to .1mm, otherwise it will take snapshots when it retracts, rather than change layers. 
+
+Under settings (the spanner), under Webcam & Timelapse, under advanced settings, change the `Timelapse bitrate` to  10000k and the FFMPEG threads to 4. This will make better quality timelapses, but as it uses 4 threads its best to leave the pi alone doing this (less than a minute or so)
+
+
+
+
+
