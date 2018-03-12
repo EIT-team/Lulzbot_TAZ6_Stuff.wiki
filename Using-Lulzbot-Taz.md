@@ -36,3 +36,6 @@ You can now send print jobs to the printer using the `Print with Octoprint` butt
 
 ![print with octoprint](https://github.com/EIT-team/Lulzbot_TAZ6_Stuff/blob/master/guide_images/Cura_print_ready.png)
 
+
+### Guides on Cura
+there are some useful guides [here](https://www.youtube.com/watch?v=iA5cAZhmyHg) [here](https://www.youtube.com/watch?v=fGwBMFuMbos) and [here](https://www.youtube.com/watch?v=oTAHA9zaxWk)
